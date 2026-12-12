@@ -4,7 +4,7 @@
     <CentralPackageTransitivePinningEnabled>false</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup Label="CLI">
-    <PackageVersion Include="System.CommandLine" Version="3.0.0" />
+    <PackageVersion Include="System.CommandLine" Version="3.0.1" />
   </ItemGroup>
   <ItemGroup Label="Analysis">
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
